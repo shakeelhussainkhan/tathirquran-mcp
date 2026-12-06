@@ -1,0 +1,12 @@
+name = "tathirquran-mcp"
+main = "src/worker.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# SUPABASE_ANON_KEY is set as a secret:  wrangler secret put SUPABASE_ANON_KEY
+# (the project's PUBLIC anon key — read-only under row-level security)
+[vars]
+SUPABASE_URL = "https://usabpihmtlogffdnbexj.supabase.co"
+
+# Custom domain (attach after the first deploy):
+# routes = [{ pattern = "mcp.tathirquran.com", custom_domain = true }]
