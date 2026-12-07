@@ -8,7 +8,7 @@ accounts, no payments).
 Connect any MCP client to the hosted endpoint (no auth):
 
 ```
-https://mcp.tathirquran.com/mcp
+https://tathirquran-mcp.autocraftpro1.workers.dev/mcp
 ```
 
 ## Tools

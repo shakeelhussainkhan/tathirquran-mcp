@@ -9,4 +9,4 @@ compatibility_flags = ["nodejs_compat"]
 SUPABASE_URL = "https://usabpihmtlogffdnbexj.supabase.co"
 
 # Custom domain (attach after the first deploy):
-# routes = [{ pattern = "mcp.tathirquran.com", custom_domain = true }]
+# routes = [{ pattern = "tathirquran-mcp.autocraftpro1.workers.dev", custom_domain = true }]
