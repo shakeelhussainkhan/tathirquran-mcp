@@ -41,6 +41,7 @@ export default {
       const server = buildServer();
       const transport = new WebStandardStreamableHTTPServerTransport({
         sessionIdGenerator: undefined,
+        enableJsonResponse: true,
       });
       await server.connect(transport);
       return transport.handleRequest(request);

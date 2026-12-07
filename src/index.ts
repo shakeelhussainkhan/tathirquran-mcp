@@ -71,7 +71,7 @@ Ja'fari prayer times and the Wiladat &amp; Shahadat calendar.</p>
     try {
       const parsed = JSON.parse(body);
       const server = buildServer();
-      const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
+      const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
       res.on("close", () => {
         transport.close();
         server.close();
